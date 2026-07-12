@@ -187,3 +187,7 @@ Edit `repository_app/lib/core/constants/api_constants.dart`:
 ## License
 
 MIT
+
+## Enquires
+
+For any enquires please contact *HackCoder IT Services* on 07039537938 or 09024764263
